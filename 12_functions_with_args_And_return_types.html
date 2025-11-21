@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //arguments and return types in functions
+        function addNumbers(a, b) {
+            console.log(a + b);
+            //why return type is important 
+            //end of function |mandatory
+            return a + b;
+        }
+        addNumbers(5, 10);
+        addNumbers(10, 10, 45);
+        //return keyword sample 
+        function add(x, y) {
+            return x + y;
+            console.log("Hello World"); //unreachable code
+        }
+        let result = add(15, 25);
+        console.log("Result is :" + result);
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

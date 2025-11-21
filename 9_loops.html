@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //realtime examples of loops
+
+        //loops - used to repeat a block of code multiple times
+        //for loop syntax for -> keyword init condition increment/decrement i ++ means i = i+1;
+        for (var i = 1; i < 10; i++) {
+            document.write("Iteration number: " + i + "<br>");
+        }
+
+        //while loop syntax while(condition)
+        var j = 5;
+        while (j >= 1) {
+            document.write("While Loop Iteration: " + j + "<br>");
+            j--;
+        }
+        let seconds = 10;
+        while (seconds >= 0) {
+            document.write("Countdown: " + seconds + " seconds remaining<br>");
+            seconds--;
+        }
+        let lives = 3;
+        while (lives > 0) {
+            document.write("You have " + lives + " lives left.<br>");
+            lives--;
+        }
+        document.write("Game Over!<br>");
+
+        //do while loop syntax do{ code }while(condition)
+        //try first then check condition
+        do {
+            document.write("This will execute at least once.<br>");
+        } while (false);
+
+        let pinNumber = 1134;
+        do {
+            document.write("Please enter your PIN number.<br>");
+            pinNumber--;
+        }
+        while (pinNumber == 1130);
+        document.write("PIN accepted. Access granted.<br>");
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM </title>
+    <script>
+        //ATM BASED EXAMPLE USING SWITCH CASE
+        var atmOption = 3; // 1=Check Balance, 2=Deposit, 3=Withdraw, 4=Exit
+        var balance = 10000;
+        switch(atmOption){
+            case 1:
+                document.write("Current Balance: " + balance + "<br>");
+                break;
+            case 2:
+                var depositAmt = 5000;
+                balance += depositAmt;
+                document.write("Deposit Successful. New Balance: " + balance + "<br>");
+                break;
+            case 3:
+                var withdrawAmount = 5000;
+                if(withdrawAmount >balance){
+                    document.write("Insufficient funds for this withdrawal.<br>");
+                }
+                else{
+                    balance -= withdrawAmount;
+                    document.write("Withdrawal successful. New balance: " + balance + "<br>");
+                }
+            break;
+            case 4:
+                document.write("Thank you for using the ATM. Goodbye!<br>");
+                break;
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

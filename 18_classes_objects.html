@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //class and objects in javascript
+        class Person {
+            //memory allocation
+            constructor(name, age, degree) {
+                //this keyword - refers to current object 
+                this.name = name;
+                this.age = age;
+                this.degree = degree;
+            }
+            //class method
+            sayHello() {
+                console.log("Hello from " + this.name);
+            }
+        }
+        //creating objects
+        let person1 = new Person("John", 25, "B.Tech");
+        let person2 = new Person("Jane", 22, "M.Sc");
+        let person3 = new Person("Mike", 30, "MBA");
+        //using the objects
+        person1.sayHello();
+        person2.sayHello();
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

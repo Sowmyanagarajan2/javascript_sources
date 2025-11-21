@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //outer loop - iterates through rows
+        for (let i = 0; i < 3; i++) {
+            //inner loop 
+            for (let j = 0; j < 2; j++) {
+                document.write("i = " + i + ", j = " + j + "<br>");
+            }
+        }
+        //pattern printing using nested loops
+        let rows = 4; //number of rows
+        for (let i = 1; i <= rows; i++) { //outer loop for rows
+            for (let j = 1; j <= i; j++) { //inner loop for columns
+                document.write("* "); //print star
+            }
+            document.write("<br>"); //new line after each row
+        }
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

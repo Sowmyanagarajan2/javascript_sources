@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //var let const - keywords to declare variables
+        //var - global scope, can be re-declared and updated
+        //let - block scope, cannot be re-declared, can be updated
+        //const - block scope, cannot be re-declared, cannot be updated
+        var city="New York";
+        const account_number=123456;    
+        //account_number=654321; //Error: Assignment to constant variable
+        {
+            var country="USA";
+            let state="UAE"
+            document.write(state+"<br>"); //UAE
+        }
+        document.write(city+"<br>"); //New York
+        document.write(country+"<br>"); //USA      
+        document.write(state+"<br>"); //Error: state is not defined
+  
+  </script>
+</head>
+<body>
+    
+</body>
+</html>

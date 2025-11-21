@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //banking example using conditional statements
+        var balance = 10000;
+        var withdrawalAmount = 6000;
+        if(withdrawalAmount > balance){
+            document.write("Insufficient funds for this withdrawal.<br>");
+        }
+        else{
+            balance -= withdrawalAmount;
+            document.write("Withdrawal successful. New balance: " + balance + "<br>");
+        }
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

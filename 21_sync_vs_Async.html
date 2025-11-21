@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        //synchronous vs asynchronous JavaScript
+
+        //synchronous example
+        //order of execution matters | one task at a time
+        console.log("Synchronous Example:");
+        function syncFunction() {
+            console.log("Step 1");
+            console.log("Step 2");
+            console.log("Step 3");
+        }
+        syncFunction();
+
+        //asynchronous example
+        //order of execution does not matter | multiple tasks at a time
+
+        console.log("Asynchronous Example:");
+        function asyncFunction() {
+            setTimeout(()=>{
+                console.log("Step 1");
+            }, 2000);
+        }
+        console.log("Starting Asynchronous Function");
+        asyncFunction();
+        console.log("Asynchronous Function Called");
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

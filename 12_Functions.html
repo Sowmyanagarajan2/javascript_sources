@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //functions - reusable blocks of code that perform a specific task
+        //function declaration
+        function greet() 
+        {
+            document.write("Hello, welcome to learning JavaScript functions!<br>");
+        }
+        greet(); //function call
+        greet(); //function call
+        greet(); //function call
+       
+        //function with parameters
+        function greetUser(name) 
+        {
+            document.write("Hello, " + name + "! Welcome to JavaScript functions.<br>");
+        }
+        greetUser("Alice"); //function call with argument
+        greetUser("Bob"); //function call with argument
+        greetUser("Charlie"); //function call with argument
+        greetUser("Diana"); //function call with argument
+
+        let displayAccountNumber = function() {
+            document.write("Your account number is: " + 112233445566 + "<br>");
+        };
+        displayAccountNumber(); //function call
+
+        //arrow function
+        const showBalance = () => {
+            document.write("Your current balance is: $" + 2500 + "<br>");
+        };
+
+    </script>
+</body>
+
+</html>
